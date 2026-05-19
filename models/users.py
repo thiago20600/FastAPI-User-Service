@@ -8,6 +8,7 @@ class User(SQLModel, table=True):
     password: str
     email: str = Field(index=True, unique=True)
     active: bool = False
+    rol: str = Field(default="cliente")
 
 
 class UserCreate(SQLModel):

@@ -6,9 +6,13 @@ from config import settings
 
 oauth2_scheme = OAuth2PasswordBearer(tokenUrl="login") 
 
-def create_access_token(subject:str):
+def create_access_token(subject: str, rol: str):
     expire = datetime.now(timezone.utc) + timedelta(minutes=30)
-    token = jwt.encode({'sub': subject, 'exp': expire}, settings.SECRET_KEY_JWT, algorithm=settings.ALGORITHM)
+    token = jwt.encode(
+        {'sub': subject, 'rol': rol, 'exp': expire},
+        settings.SECRET_KEY_JWT,
+        algorithm=settings.ALGORITHM
+    )
     return token
 
 

@@ -16,6 +16,16 @@ Microservicio REST para gestión de usuarios con autenticación JWT y base de da
 - Docker
 - Docker Compose
 
+## Funcionalidades
+
+- Registro de usuarios
+- Login y autenticación JWT
+- Activación de cuenta mediante token
+- Protección de rutas autenticadas
+- CRUD de usuarios
+- Persistencia de datos con PostgreSQL
+- Contenerización completa con Docker
+
 ## Cómo correrlo
 
 1. Cloná el repositorio
